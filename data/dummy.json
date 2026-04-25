@@ -1,0 +1,51 @@
+{
+  "complaints": [
+    {
+      "id": "JB-1001",
+      "name": "Ravi Kumar",
+      "email": "ravi@example.com",
+      "phone": "9876543210",
+      "category": "Police misconduct",
+      "description": "Delayed FIR registration at local police station",
+      "status": "in-review",
+      "date": "2025-03-10"
+    },
+    {
+      "id": "JB-1002",
+      "name": "Sneha Sharma",
+      "email": "sneha@example.com",
+      "phone": "9876543211",
+      "category": "Judicial delay",
+      "description": "Case pending for over 2 years without hearing",
+      "status": "resolved",
+      "date": "2025-02-18"
+    },
+    {
+      "id": "JB-1003",
+      "name": "Amit Singh",
+      "email": "amit@example.com",
+      "phone": "9876543212",
+      "category": "Corruption",
+      "description": "Government official demanded bribe for license",
+      "status": "in-progress",
+      "date": "2025-04-01"
+    }
+  ],
+  "stats": {
+    "total": 5,
+    "resolved": 2,
+    "inProgress": 1,
+    "inReview": 1,
+    "submitted": 1,
+    "avgResolutionDays": 14
+  },
+  "feedbacks": [
+    {
+      "id": 1,
+      "name": "Ravi Kumar",
+      "rating": 5,
+      "message": "Excellent platform! Very transparent process.",
+      "date": "2025-03-15"
+    }
+  ]
+}
